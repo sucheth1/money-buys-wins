@@ -1,5 +1,7 @@
 # Does Money Buy Wins? MLB payroll and winning, 1985–2016
 
+**Live report:** https://sucheth1.github.io/money-buys-wins/
+
 Quarto report using the Lahman Baseball Database (918 team-seasons).
 
 - `report.qmd`: the report (Python/Jupyter engine)
